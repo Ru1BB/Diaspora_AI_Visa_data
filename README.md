@@ -330,3 +330,7 @@ This data powers the [Diaspora AI Visa API](https://diasporaai.dev) — the only
 ---
 
 *Last updated: October 2026*
+
+## License for independent additions to this fork
+
+[MITNC-1.1](LICENSE-MITNC) applies only to original, separately identifiable additions owned by Ru1BB and specific to this fork. The upstream dataset remains under [CC BY 4.0](LICENSE). No additional restrictions apply to that dataset, upstream contributions or third-party material.
